@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme{
+  
+   /* Fundos */
+  --color-fundo: #191310;             /* fundo principal do site */
+  --color-fundo-alt: #2c2019;         /* fundo de seções alternadas (sobre, galeria, encomenda) */
+  --color-fundo-imagem: #4a3524;      /* base dos gradientes de placeholder de foto */
+ 
+  /* Marca / acento */
+  --color-carvalho: #b5814a;          /* linhas decorativas, borda no hover */
+  --color-carvalho-claro: #d9a869;    /* destaque: labels, links no hover, preço, itálico */
+ 
+  /* Texto */
+  --color-texto: #efe6d4;             /* texto principal (títulos, texto claro) */
+  --color-texto-fraco: #D0A165;       /* texto secundário (parágrafos, descrições) */
+ 
+  /* Ação / CTA */
+  --color-vermelho: #7d3130;          /* botão primário, WhatsApp, CTA */
+  --color-vermelho-claro: #a34a3f;    /* hover do botão primário/CTA */
+ 
+  /* Borda */
+  --color-linha: rgba(239, 230, 212, 0.13);
+ 
+  /* Fontes */
+  --font-display: "Fraunces", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body{
+  font-family: var(--font-sans);
+  background-color: black;
+}

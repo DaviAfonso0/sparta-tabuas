@@ -1,0 +1,14 @@
+.traco-detalhes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.traco-detalhes::before{
+    content:"";
+    display: block;
+    width: 30px;
+    height: 5px;
+    background-color: #D0A165;
+    border-radius: 10px;
+}
