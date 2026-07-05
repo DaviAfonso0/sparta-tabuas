@@ -1,16 +1,52 @@
-# React + Vite
+# Sparta Tábuas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site institucional da **Sparta Tábuas**, marcenaria artesanal de Perdões (MG) especializada em tábuas, petisqueiras, cabos de faca e abridores feitos à mão em madeira maciça.
 
-Currently, two official plugins are available:
+O site apresenta a marcenaria, mostra fotos das peças e direciona o contato direto para o WhatsApp — pedidos, tamanhos e valores são combinados por lá.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🔗 Acesse
 
-## React Compiler
+https://sparta-tabuas.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Funcionalidades
 
-## Expanding the ESLint configuration
+- Apresentação da marcenaria e do trabalho artesanal
+- Galeria com fotos das peças
+- Catálogo por categoria (tábuas, petisqueiras, cabos de faca, abridores)
+- Botão flutuante e CTAs diretos para o WhatsApp
+- Layout responsivo (mobile e desktop)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologias
+
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+
+## 🎨 Design
+
+Tema com paleta inspirada em madeira (tons de carvalho e creme) e um vermelho de destaque para as ações principais. Tipografia combina **Fraunces** (títulos) e **Inter** (texto corrido). As cores e fontes ficam centralizadas em `theme.css`.
+
+## 🚀 Rodando o projeto localmente
+
+```bash
+# clonar o repositório
+git clone https://github.com/DaviAfonso0/sparta-tabuas.git
+
+# entrar na pasta
+cd sparta-tabuas
+
+# instalar as dependências
+npm install
+
+# rodar em modo desenvolvimento
+npm run dev
+```
+
+## 📱 Contato
+
+- WhatsApp: +55 37 9116-4089
+- Instagram: @spartatabuas
+
+---
+
+Desenvolvido por [Davi Afonso](https://github.com/DaviAfonso0)
