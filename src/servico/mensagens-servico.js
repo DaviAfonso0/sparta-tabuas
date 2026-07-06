@@ -13,9 +13,9 @@ Aguardo seu retorno. Obrigado!`;
 export function mensagemNormal(){
     const mensagem = `Olá! Tudo bem?
 
-                    Conheci a Sparta Tábuas através do site e gostaria de receber mais informações sobre os produtos disponíveis e solicitar um orçamento.
+Conheci a Sparta Tábuas através do site e gostaria de receber mais informações sobre os produtos disponíveis e solicitar um orçamento.
 
-                    Aguardo seu retorno. Obrigado!`;
+Aguardo seu retorno. Obrigado!`;
 
-    return `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`
+    return `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
 }
