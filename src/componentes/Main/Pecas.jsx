@@ -18,7 +18,7 @@ function Pecas(){
             em contato pelo WhatsApp.
           </p>
         </div>
-        <ul className="flex flex-wrap gap-1 mt-4 justify-around">
+        <ul className="flex flex-wrap gap-x-1 gap-y-10 mt-4 justify-around">
           <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
             <img
               src={tabua}
