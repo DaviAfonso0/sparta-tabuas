@@ -1,9 +1,10 @@
 import tabua from "../../assets/tabua-5.jpeg"
+import * as servico from "../../servico/mensagens-servico"
 
 
 function Feito(){
     return (
-      <div className="flex flex-col gap-y-7 border-b border-linha py-11 px-8 bg-fundo text-white xl:flex-row items-center justify-between">
+      <div className="flex flex-col gap-y-7 border-b border-linha py-8 px-9 bg-fundo text-white xl:flex-row items-center justify-between">
         <section className="flex flex-col gap-y-4">
           <p className="text-texto-fraco uppercase text-[15px]">
             Feito à mão em Bom Despacho, MG
@@ -25,7 +26,7 @@ function Feito(){
               Ver as Peças
             </a>
             <a
-              href="#"w-full sm:w-auto
+              href={servico.mensagemNormal()}
               target="_blank"
               rel="noopener noreferrer"
               className="p-4 rounded-lg border border-[#CABFA9] text-[#CABFA9] text-center w-full sm:w-auto"
@@ -39,7 +40,7 @@ function Feito(){
             <img
               src={tabua}
               alt="tábua de carne"
-              className="w-[600px] rounded-lg"
+              className="w-[500px] rounded-lg"
             />
           </div>
         </section>

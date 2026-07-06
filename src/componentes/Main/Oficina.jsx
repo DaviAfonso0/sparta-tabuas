@@ -8,11 +8,11 @@ import tabua6 from "../../assets/tabua-8.jpeg"
 
 function  Oficina(){
     return(
-        <div className='text-white border-b border-linha py-15 px-8 bg-fundo-alt' id='oficina'>
+        <div className='text-white border-b border-linha py-14 px-8 bg-fundo-alt' id='oficina'>
             <p className='text-texto-fraco uppercase text-[15px] mb-3'>Direto da oficina</p>
             <div className='flex justify-between flex-wrap gap-y-4'>
                 <h2 className="text-4xl font-display">Algumas tábuas prontas</h2>
-                <a href="#" target="_blank" rel="noopener noreferrer" className='flex items-center gap-x-2 border-b border-[#CABFA9] pb-1'>
+                <a href="https://www.instagram.com/spartatabuas/" target="_blank" rel="noopener noreferrer" className='flex items-center gap-x-2 border-b border-[#CABFA9] pb-1'>
                     <InstagramIcon sx={{fontSize: "21px"}}></InstagramIcon>
                     Seguir no Instagram
                 </a>

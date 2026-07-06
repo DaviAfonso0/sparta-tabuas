@@ -6,12 +6,12 @@ function Header() {
   const [menuAberto, setMenuAberto] = useState(false);
 
   return (
-    <header className="flex flex-col lg:flex-row justify-between items-center text-white bg-fundo border-b border-linha">
+    <header className="flex flex-col lg:flex-row justify-between items-center text-white bg-fundo border-b border-linha" id="header">
 
       {/* Logo + botão hamburguer */}
       <section className="flex justify-between items-center p-6 w-full lg:w-auto">
         <div className="flex items-center gap-x-2">
-          <img src={logo} alt="logo-sparta" className="h-[90px]" />
+          <img src={logo} alt="logo-sparta" className="h-[60px] lg:h-[90px]" />
 
           <div>
             <h1 className="text-2xl font-display">Sparta</h1>

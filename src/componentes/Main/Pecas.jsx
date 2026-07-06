@@ -2,11 +2,12 @@ import tabua from"../../assets/tabua-7.jpeg"
 import cabo from"../../assets/cabo.jpeg"
 import abridor from"../../assets/abridores.jpeg"
 import petisqueira from"../../assets/petisqueira.jpeg"
+import * as servico from "../../servico/mensagens-servico"
 
 function Pecas(){
     return (
       <div className="border-b border-linha py-15 px-8 bg-fundo text-white" id="pecas">
-        <div className="flex flex-col gap-y-4">
+        <div className="flex flex-col gap-y-4 px-3">
           <p className="text-texto-fraco uppercase text-[15px]">
             O que nós fazemos
           </p>
@@ -17,8 +18,8 @@ function Pecas(){
             em contato pelo WhatsApp.
           </p>
         </div>
-        <ul className="flex flex-wrap gap-6 mt-4 justify-center">
-          <li className="w-[300px] border border-linha rounded-lg overflow-hidden pb-2">
+        <ul className="flex flex-wrap gap-1 mt-4 justify-around">
+          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
             <img
               src={tabua}
               alt="tábua de cortar carne"
@@ -33,7 +34,7 @@ function Pecas(){
               <div className="flex justify-between items-center">
                 <p className="text-texto-fraco">Sob consulta</p>
                 <p className="border-b border-border-linha pb-1">
-                  <a href="#" target="_blank" rel="noopener noreferrer">
+                  <a href={servico.mensagemProduto("Tábua")} target="_blank" rel="noopener noreferrer">
                     Pedir →
                   </a>
                 </p>
@@ -41,7 +42,7 @@ function Pecas(){
             </div>
           </li>
 
-          <li className="w-[300px] border border-linha rounded-lg overflow-hidden pb-2">
+          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
             <img
               src={petisqueira}
               alt="petisqueira"
@@ -53,7 +54,7 @@ function Pecas(){
               <div className="flex justify-between items-center">
                 <p className="text-texto-fraco">Sob consulta</p>
                 <p className="border-b border-border-linha pb-1">
-                  <a href="#" target="_blank" rel="noopener noreferrer">
+                  <a href={servico.mensagemProduto("Petisqueira")} target="_blank" rel="noopener noreferrer">
                     Pedir →
                   </a>
                 </p>
@@ -61,7 +62,7 @@ function Pecas(){
             </div>
           </li>
 
-          <li className="w-[300px] border border-linha rounded-lg overflow-hidden pb-2">
+          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
             <img
               src={cabo}
               alt="cabo de faca"
@@ -73,7 +74,7 @@ function Pecas(){
               <div className="flex justify-between items-center">
                 <p className="text-texto-fraco">Sob consulta</p>
                 <p className="border-b border-border-linha pb-1">
-                  <a href="#" target="_blank" rel="noopener noreferrer">
+                  <a href={servico.mensagemProduto("Cabo de Faca")} target="_blank" rel="noopener noreferrer">
                     Pedir →
                   </a>
                 </p>
@@ -81,7 +82,7 @@ function Pecas(){
             </div>
           </li>
 
-          <li className="w-[300px] border border-linha rounded-lg overflow-hidden pb-2">
+          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
             <img
               src={abridor}
               alt="abridores"
@@ -93,7 +94,7 @@ function Pecas(){
               <div className="flex justify-between items-center">
                 <p className="text-texto-fraco">Sob consulta</p>
                 <p className="border-b border-border-linha pb-1">
-                  <a href="#" target="_blank" rel="noopener noreferrer">
+                  <a href={servico.mensagemProduto("Abridor")} target="_blank" rel="noopener noreferrer">
                     Pedir →
                   </a>
                 </p>

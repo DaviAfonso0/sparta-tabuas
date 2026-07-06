@@ -1,4 +1,5 @@
 import logo from "../../assets/logo.png"
+import * as servico from "../../servico/mensagens-servico"
 
 function Encomendar(){
     return(
@@ -6,7 +7,7 @@ function Encomendar(){
             <img src={logo} alt="logo sparta" className="w-[80px]"/>
             <h2 className="text-3xl font-display">Bora encomendar a sua?</h2>
             <p className="text-[#CABFA9] text-[15px] text-center mb-4">Fale conosco pelo WhatsApp e encomende uma peça artesanal feita especialmente para você.</p>
-            <a href="#" target="_blank" rel="noopener noreferrer" className="bg-vermelho p-4 rounded-lg border border-vermelho-claro ">Chamar no WhatsApp</a>
+            <a href={servico.mensagemNormal()} target="_blank" rel="noopener noreferrer" className="bg-vermelho p-4 rounded-lg border border-vermelho-claro ">Chamar no WhatsApp</a>
         </div>
     )
 }
