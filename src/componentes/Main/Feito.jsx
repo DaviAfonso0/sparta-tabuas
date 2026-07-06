@@ -18,10 +18,10 @@ function Feito(){
             Tábuas, cabos de faca, abridores e petisqueiras feitos na
             marcenaria, com capricho e madeira maciça de verdade.
           </p>
-          <div className="flex gap-y-6 flex-col gap-x-[30px] sm:flex-row">
+          <div className="flex items-center gap-y-6 flex-col gap-x-[30px] sm:flex-row justify-start ">
             <a
               href="#pecas"
-              className="bg-vermelho p-4 rounded-lg border border-vermelho-claro text-center w-full sm:w-auto"
+              className="bg-vermelho p-4 rounded-lg border border-vermelho-claro text-center w-[280px] sm:w-auto"
             >
               Ver as Peças
             </a>
@@ -29,9 +29,9 @@ function Feito(){
               href={servico.mensagemNormal()}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-4 rounded-lg border border-[#CABFA9] text-[#CABFA9] text-center w-full sm:w-auto"
+              className="p-4 rounded-lg border border-[#CABFA9] text-[#CABFA9] text-center w-[280px] sm:w-auto"
             >
-              Pedir no WhatsaApp
+              Pedir no WhatsApp
             </a>
           </div>
         </section>
