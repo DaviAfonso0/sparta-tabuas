@@ -19,7 +19,7 @@ function Pecas(){
           </p>
         </div>
         <ul className="flex flex-wrap gap-x-1 gap-y-10 mt-4 justify-around">
-          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
+          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2 lg:hover:border-texto-fraco lg:hover:-translate-y-2 lg:duration-300 lg:ease-out">
             <img
               src={tabua}
               alt="tábua de cortar carne"
@@ -33,8 +33,8 @@ function Pecas(){
               </p>
               <div className="flex justify-between items-center">
                 <p className="text-texto-fraco">Sob consulta</p>
-                <p className="border-b border-border-linha pb-1">
-                  <a href={servico.mensagemProduto("Tábua")} target="_blank" rel="noopener noreferrer">
+                <p>
+                  <a href={servico.mensagemProduto("Tábua")} target="_blank" rel="noopener noreferrer" className="border-b border-border-linha pb-1 lg:hover:text-texto-fraco lg:transition-all lg:duration-300 lg:ease-in-out">
                     Pedir →
                   </a>
                 </p>
@@ -42,7 +42,7 @@ function Pecas(){
             </div>
           </li>
 
-          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
+          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2 lg:hover:border-texto-fraco lg:hover:-translate-y-2 lg:duration-300 lg:ease-out">
             <img
               src={petisqueira}
               alt="petisqueira"
@@ -53,8 +53,8 @@ function Pecas(){
               <p className="text-[#CABFA9] text-[14px]">Pra servir petisco, frios e queijo com estilo.</p>
               <div className="flex justify-between items-center">
                 <p className="text-texto-fraco">Sob consulta</p>
-                <p className="border-b border-border-linha pb-1">
-                  <a href={servico.mensagemProduto("Petisqueira")} target="_blank" rel="noopener noreferrer">
+                <p>
+                  <a href={servico.mensagemProduto("Petisqueira")} target="_blank" rel="noopener noreferrer" className="border-b border-border-linha pb-1 lg:hover:text-texto-fraco lg:transition-all lg:duration-300 lg:ease-in-out">
                     Pedir →
                   </a>
                 </p>
@@ -62,7 +62,7 @@ function Pecas(){
             </div>
           </li>
 
-          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
+          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2 lg:hover:border-texto-fraco lg:hover:-translate-y-2 lg:duration-300 lg:ease-out">
             <img
               src={cabo}
               alt="cabo de faca"
@@ -73,8 +73,8 @@ function Pecas(){
               <p className="text-[#CABFA9] text-[14px]">Acabamento em madeira maciça, feito pra durar no dia a dia.</p>
               <div className="flex justify-between items-center">
                 <p className="text-texto-fraco">Sob consulta</p>
-                <p className="border-b border-border-linha pb-1">
-                  <a href={servico.mensagemProduto("Cabo de Faca")} target="_blank" rel="noopener noreferrer">
+                <p>
+                  <a href={servico.mensagemProduto("Cabo de Faca")} target="_blank" rel="noopener noreferrer" className="border-b border-border-linha pb-1 lg:hover:text-texto-fraco lg:transition-all lg:duration-300 lg:ease-in-out">
                     Pedir →
                   </a>
                 </p>
@@ -82,7 +82,7 @@ function Pecas(){
             </div>
           </li>
 
-          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2">
+          <li className="w-[280px] border border-linha rounded-lg overflow-hidden pb-2 lg:hover:border-texto-fraco lg:hover:-translate-y-2 lg:duration-300 lg:ease-out">
             <img
               src={abridor}
               alt="abridores"
@@ -93,8 +93,8 @@ function Pecas(){
               <p className="text-[#CABFA9] text-[14px]">Abridor de garrafa em madeira, peça pequena e útil.</p>
               <div className="flex justify-between items-center">
                 <p className="text-texto-fraco">Sob consulta</p>
-                <p className="border-b border-border-linha pb-1">
-                  <a href={servico.mensagemProduto("Abridor")} target="_blank" rel="noopener noreferrer">
+                <p>
+                  <a href={servico.mensagemProduto("Abridor")} target="_blank" rel="noopener noreferrer" className="border-b border-border-linha pb-1 lg:hover:text-texto-fraco lg:transition-all lg:duration-300 lg:ease-in-out">
                     Pedir →
                   </a>
                 </p>

@@ -21,7 +21,7 @@ function Feito(){
           <div className="flex items-center gap-y-6 flex-col gap-x-[30px] sm:flex-row justify-start ">
             <a
               href="#pecas"
-              className="bg-vermelho p-4 rounded-lg border border-vermelho-claro text-center w-[280px] sm:w-auto"
+              className="bg-vermelho p-4 rounded-lg border border-vermelho-claro text-center w-[280px] sm:w-[250px] lg:hover:bg-vermelho-claro lg:hover:-translate-y-1 lg:transition-all lg:duration-300 lg:ease-in-out"
             >
               Ver as Peças
             </a>
@@ -29,7 +29,7 @@ function Feito(){
               href={servico.mensagemNormal()}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-4 rounded-lg border border-[#CABFA9] text-[#CABFA9] text-center w-[280px] sm:w-auto"
+              className="p-4 rounded-lg border border-[#CABFA9] text-[#CABFA9] text-center w-[280px] sm:w-[250px] lg:hover:border-texto-fraco lg:hover:text-texto-fraco lg:transition-all lg:duration-300 lg:ease-in-out"
             >
               Pedir no WhatsApp
             </a>

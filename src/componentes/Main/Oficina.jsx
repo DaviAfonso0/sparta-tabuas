@@ -12,7 +12,7 @@ function  Oficina(){
             <p className='text-texto-fraco uppercase text-[15px] mb-3'>Direto da oficina</p>
             <div className='flex justify-between flex-wrap gap-y-4'>
                 <h2 className="text-4xl font-display">Algumas tábuas prontas</h2>
-                <a href="https://www.instagram.com/spartatabuas/" target="_blank" rel="noopener noreferrer" className='flex items-center gap-x-2 border-b border-[#CABFA9] pb-1'>
+                <a href="https://www.instagram.com/spartatabuas/" target="_blank" rel="noopener noreferrer" className='flex items-center gap-x-2 border-b border-[#CABFA9] pb-1 lg:hover:text-texto-fraco lg:hover:border-texto-fraco lg:transition-all lg:duration-300 lg:ease-in-out'>
                     <InstagramIcon sx={{fontSize: "21px"}}></InstagramIcon>
                     Seguir no Instagram
                 </a>

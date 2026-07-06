@@ -14,12 +14,12 @@ function Footer(){
                 </a>
             
                 <div className="text-[#CABFA9] flex flex-col gap-y-4">
-                    <a href={servico.mensagemNormal()} target="_blank" rel="noopener noreferrer" className='flex items-center gap-x-2'>
+                    <a href={servico.mensagemNormal()} target="_blank" rel="noopener noreferrer" className='flex items-center gap-x-2 lg:hover:text-texto-fraco lg:transition-all lg:duration-300 lg:ease-in-out'>
                         <MapsUgcIcon></MapsUgcIcon>
                         55 37 9116-4089
                     </a>
             
-                    <a href="https://www.instagram.com/spartatabuas/" target="_blank" rel="noopener noreferrer" className='flex items-center gap-x-2'>
+                    <a href="https://www.instagram.com/spartatabuas/" target="_blank" rel="noopener noreferrer" className='flex items-center gap-x-2  lg:hover:text-texto-fraco lg:transition-all lg:duration-300 lg:ease-in-out'>
                         <InstagramIcon></InstagramIcon>
                         @spartatabuas
                     </a>
