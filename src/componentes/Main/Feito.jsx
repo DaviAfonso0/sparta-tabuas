@@ -3,7 +3,7 @@ import tabua from "../../assets/tabua-5.jpeg"
 
 function Feito(){
     return (
-      <div className="border-b border-linha py-11 px-8 bg-fundo text-white xl:flex items-center justify-between">
+      <div className="flex flex-col gap-y-7 border-b border-linha py-11 px-8 bg-fundo text-white xl:flex-row items-center justify-between">
         <section className="flex flex-col gap-y-4">
           <p className="text-texto-fraco uppercase text-[15px]">
             Feito à mão em Bom Despacho, MG
@@ -17,18 +17,18 @@ function Feito(){
             Tábuas, cabos de faca, abridores e petisqueiras feitos na
             marcenaria, com capricho e madeira maciça de verdade.
           </p>
-          <div className="flex gap-x-[30px]">
+          <div className="flex gap-y-6 flex-col gap-x-[30px] sm:flex-row">
             <a
               href="#pecas"
-              className="bg-vermelho p-4 rounded-lg border border-vermelho-claro "
+              className="bg-vermelho p-4 rounded-lg border border-vermelho-claro text-center w-full sm:w-auto"
             >
               Ver as Peças
             </a>
             <a
-              href="#"
+              href="#"w-full sm:w-auto
               target="_blank"
               rel="noopener noreferrer"
-              className="p-4 rounded-lg border border-[#CABFA9] text-[#CABFA9]"
+              className="p-4 rounded-lg border border-[#CABFA9] text-[#CABFA9] text-center w-full sm:w-auto"
             >
               Pedir no WhatsaApp
             </a>
